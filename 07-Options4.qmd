@@ -34,7 +34,7 @@ If we add these two positions together, we get the net position shown by the bla
 
 ![](assets/Options4-spotputcomb.png)
 
-The figure below is the same as the previous figure, but zoomed in. Note how the net position now looks a lot like holding a long call option position. Long Spot + Short Put = Long Call.
+The figure below is the same as the previous figure, but zoomed in. Note how the net position now looks a lot like holding a long call option position. Long Spot + Long Put = Long Call.
 
 ![](assets/Options4-spotputcombzoom.png)
 
